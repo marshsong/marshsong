@@ -10,7 +10,7 @@ An AI architectural rendering tool that turns SketchUp, Rhino, Revit, and CAD sc
 
 * AI architectural visualization
 * Built with Next.js and TypeScript
-* Currently live and continuously improving
+* Live and under active development
 
 ## Interests
 
